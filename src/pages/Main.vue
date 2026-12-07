@@ -8,6 +8,9 @@
                         <a href="#about">Обо мне</a>
                     </li>
                     <li>
+                        <a href="#experience">Опыт</a>
+                    </li>
+                    <li>
                         <a href="#projects">Проекты</a>
                     </li>
                     <li>
@@ -21,16 +24,17 @@
             <section class="about">
                 <div class="about-wrapper">
                     <div class="about-text">
-                        <h1>Обо мне</h1>
+                        <div class="about-heading">
+                            <h1>Горбачёв Кирилл</h1>
+                            <p>Lead Frontend Developer</p>
+                        </div>
                         <div>
-                            <p>
-                                <ul>
-                                    <li>📍 Превращаю абстрактные идеи в удобный UI</li>
-                                    <li>📍 Проявляю внимание к деталям и мелочам</li>
-                                    <li>📍 Пишу простой поддерживаемый код</li>
-                                    <li>📍 Имею отличные навыки коммуникации</li>
-                                </ul>
-                            </p>
+                            <ul>
+                                <li>📍 Превращаю абстрактные идеи в удобный UI</li>
+                                <li>📍 Проявляю внимание к деталям и мелочам</li>
+                                <li>📍 Пишу простой поддерживаемый код</li>
+                                <li>📍 Имею отличные навыки коммуникации</li>
+                            </ul>
                             <p>
                                 Для меня веб-разработка – это не только работа, но и хобби,
                                 которое вдохновляет и побуждает меня постоянно
@@ -46,24 +50,20 @@
                     </div>
                     <div class="about-img">
                         <div class="about-img__container">
-                            <img :src="My_photo" alt="my-photo">
+                            <img :src="My_photo" alt="Горбачёв Кирилл">
                         </div>
                     </div>
                 </div>
                 <div class="about-achivements">
-                    <h3>Достижения</h3>
+                    <h3>Достижения за последний год</h3>
                     <div>
                         <ul>
-                            <li>— Реализовал backend- и frontend-часть сервиса, который ищет
-                            утечки воды в системе водоснабжения Минска. Проект успешно
-                            внедрен компанией и пользуется спросом по сей день</li>
-                            <li>— Разработал frontend-часть сервиса автоматизированного
-                            управления очистными сооружениями, который внедрен в
-                            нескольких городах Беларуси</li>
-                            <li>— Разработал корпоративный сайт для компании с нуля, начиная
-                            с концепции, заканчивая деплоем и поддержкой</li>
-                            <li>— Несколько успешно завершенных заказов на фрилансе</li>
-                            <li>— Многочисленные pet-проекты</li>
+                            <li>— Спроектировал воронку PWA и сделал её кроссбраузерной для Android и разных версий iOS</li>
+                            <li>— Спроектировал Prelanding и собрал понятную структуру</li>
+                            <li>— Разработал библиотеку игр Playable и Playable Creative</li>
+                            <li>— Внедрил сервис «Конструктор Playable»</li>
+                            <li>— Спроектировал систему игр для интеграции PWA, Prelanding и Playable с пользовательскими сценариями</li>
+                            <li>— Разработал сборщик игр в формате Playable под рекламные сети Unity, Facebook, TikTok, Moloco и Google UAC</li>
                         </ul>
                     </div>
                 </div>
@@ -72,16 +72,77 @@
                     <div>
                         <ul>
                             <li>Языки программирования: JavaScript, TypeScript, SQL</li>
-                            <li>Фреймворки: React, Vue и их экосистеми, Next.js, Nuxt.js для SSR</li>
-                            <li>Библиотеки: 
+                            <li>Фреймворки: React, Vue и их экосистемы, Next.js, Nuxt.js для SSR</li>
+                            <li>Библиотеки:
                                 <br>state-management: RTK, Zustand, Recoil, Vuex, Pinia
-                                <br>UI: AntDesign, MaterialUI, Element Plus
-                                <br>Остальное: Chart.js, Socket.io, GSAP, Pixi, Three,js, Axios</li>
-                            <li></li>
-                            <li></li>
+                                <br>UI: AntDesign, MaterialUI, Element Plus, PrimeVue
+                                <br>Остальное: Chart.js, Socket.io, GSAP, Pixi, Three.js, Axios, Pinia Colada, Storybook</li>
+                            <li>Верстка: HTML, CSS с препроцессорами и без</li>
+                            <li>Дополнительно: Figma, Git, GitLab, CI/CD, Node.js, Express, Sequelize</li>
                         </ul>
                     </div>
                 </div>
+            </section>
+            <a name="experience"></a>
+            <section class="experience" id="experience">
+                <h1>Опыт работы</h1>
+                <article class="job">
+                    <h3>Lead Frontend Developer</h3>
+                    <p class="job-meta">«Медиабаинг» · октябрь 2024 — настоящее время</p>
+                    <ul>
+                        <li>— Разработка клиентской части веб-приложений</li>
+                        <li>— Code review</li>
+                        <li>— Проектирование архитектуры продуктов компании</li>
+                        <li>— Декомпозиция и оценка задач, поставленных бизнесом</li>
+                        <li>— Контроль сроков и качества исполнения поставленных задач</li>
+                        <li>— Управление отделом Frontend разработки</li>
+                        <li>— Подбор новых разработчиков в команду</li>
+                        <li>— Развитие членов команды: наставничество и коучинг, индивидуальные планы профессионального развития, оценка и конструктивная обратная связь, мотивация и поддержка</li>
+                        <li>— Повышение качества разработки</li>
+                        <li>— Выстраивание и улучшение процессов разработки</li>
+                        <li>— Развитие командного взаимодействия</li>
+                        <li>— Взаимодействие с коллегами из смежных отделов</li>
+                        <li>— Работа с документацией проекта</li>
+                        <li>— Анализ рынка и конкурентов</li>
+                        <li>— Интеграция с сервисами партнёров</li>
+                    </ul>
+                </article>
+                <article class="job">
+                    <h3>Middle Frontend Developer</h3>
+                    <p class="job-meta">MOOZ · март 2023 — октябрь 2024</p>
+                    <ul>
+                        <li>— Делал клиентскую часть на Vue 3 и Vuex</li>
+                        <li>— Подключал Twilio, Electron, Cordova, WebRTC, Socket и SCSS</li>
+                        <li>— Подключал оплату через Stripe.js</li>
+                        <li>— Собирал приложения для Windows, Android, Mac и iOS</li>
+                        <li>— Добавлял функциональность, чинил баги, рефакторил и делал код-ревью</li>
+                    </ul>
+                </article>
+                <article class="job">
+                    <h3>Frontend-Developer</h3>
+                    <p class="job-meta">ООО «АМИС-АйТи» · март 2022 — настоящее время</p>
+                    <ul>
+                        <li>— Разработка пользовательских интерфейсов для внутренних продуктов и сервисов</li>
+                        <li>— Взаимодействие с заказчиками</li>
+                    </ul>
+                </article>
+                <article class="job">
+                    <h3>Веб-разработчик</h3>
+                    <p class="job-meta">ЧТУП «ГАЗАВТОЛИДЕР» · февраль 2019 — ноябрь 2020</p>
+                    <ul>
+                        <li>— Поддержка и наполнение веб-сайта</li>
+                        <li>— Продвижение компании</li>
+                    </ul>
+                </article>
+                <h2>Образование</h2>
+                <article class="job">
+                    <h3>Белорусский национальный технический университет</h3>
+                    <p class="job-meta">Бакалавр, выпуск 2022</p>
+                </article>
+                <article class="job">
+                    <h3>IT-Academy</h3>
+                    <p class="job-meta">Курсы по разработке веб-сайтов с использованием HTML, CSS, JavaScript, 2020–2021</p>
+                </article>
             </section>
             <a name="projects"></a>
             <section class="projects" ref="projectsItem">
@@ -102,6 +163,10 @@
                         <span>
                             <a target="_blank" href="mailto:gorbachyovKS@gmail.com">gorbachyovKS@gmail.com</a>
                         </span>
+                    </div>
+                    <div class="text-link">
+                        <span>📍 Город:</span>
+                        <span>Минск, Беларусь</span>
                     </div>
                     <div class="text-link">
                         <span>📞 Мобильный телефон:</span>
@@ -185,6 +250,17 @@ onMounted(() => {
         duration: 1
     })
 
+    gsap.from('.experience', {
+        scrollTrigger: {
+            scroller: '.wrapper',
+            trigger: '.experience',
+            toggleActions: 'restart none none none',
+        },
+        y: 40,
+        opacity: 0,
+        duration: 0.8
+    })
+
     gsap.fromTo(".header-logo", 8, {
         width: "0",
         }, {
@@ -234,7 +310,7 @@ const projects = ref([
     {
         title: 'AMIS-LEAK', 
         subtitle: 'Коммерческое приложение AMIS-LEAK разработано компанией для частного использования. Получение данных с удаленного сервера для математических расчетов, использование данных для построения графиков и анализа. Создание собственных промежуточных точек на карте и полный доступ к их отключению/включению отслеживания. Интеграция с PostgreSQL для создания собственной базы данных, хранения необходимой информации и работы с ней.', 
-        technologies: ['Vue', 'Pinia', 'CHart.js', 'Axios', 'Vue-yandex-maps', 'Xlsx',],
+        technologies: ['Vue', 'Pinia', 'Chart.js', 'Axios', 'Vue-yandex-maps', 'Xlsx'],
         link: '',
         img: 'amis-leak'
     },
@@ -346,6 +422,12 @@ main {
     padding: 10px 15px;
 }
 
+.about-heading {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
 .about-text > div {
     display: flex;
     flex-direction: column;
@@ -387,6 +469,36 @@ main {
 .about-technologies h3 {
     margin-bottom: 10px;
 }
+.experience {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.experience > h2 {
+    margin-top: 8px;
+}
+
+.job {
+    padding: 10px 15px;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.25);
+}
+
+.job h3 {
+    font-size: 16px;
+}
+
+.job-meta {
+    margin: 4px 0 10px;
+}
+
+.job ul {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
 .projects {
     display: flex;
     flex-direction: column;
