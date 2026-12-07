@@ -174,6 +174,12 @@
                             <a target="_blank" href="tel:+375259398755">375 25 939 87 55</a>
                         </span>
                     </div>
+                    <div class="text-link">
+                        <span>📄 CV:</span>
+                        <span>
+                            <a target="_blank" href="./document/CV.pdf">Скачать</a>
+                        </span>
+                    </div>
                 </div>                
                 <div class="circle-links">
                     <ul>
