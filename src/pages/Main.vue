@@ -11,9 +11,6 @@
                         <a href="#experience">Опыт</a>
                     </li>
                     <li>
-                        <a href="#projects">Проекты</a>
-                    </li>
-                    <li>
                         <a @click="scrollBottom">Контакты</a>
                     </li>
                 </ul>
@@ -144,11 +141,6 @@
                     <p class="job-meta">Курсы по разработке веб-сайтов с использованием HTML, CSS, JavaScript, 2020–2021</p>
                 </article>
             </section>
-            <a name="projects"></a>
-            <section class="projects" ref="projectsItem">
-                <h1>Проекты</h1>
-                <Project :projects="projectsItem" v-for="project in projects" :key="project.title" :project="project"/>
-            </section>
             <section class="contacts">
                 <h1>Контакты</h1>
                 <div class="text-links">
@@ -204,15 +196,12 @@
 </template>
 
 <script setup>
-import { onMounted, ref } from 'vue';
-import Project from '@/components/Project.vue'
+import { onMounted } from 'vue';
 import My_photo from '@/assets/my_photo.webp'
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SteppedEase } from 'gsap/gsap-core';
 gsap.registerPlugin(ScrollTrigger);
-
-const projectsItem = ref()
 
 const scrollBottom = () => {
     const page = document.querySelector('.wrapper')
@@ -297,30 +286,6 @@ onMounted(() => {
     }, 0);
 
 })
-
-const projects = ref([
-    {
-        title: 'Интернет-магазин', 
-        subtitle: 'Интернет-магазин продуктов. С функцией фильтра с нумерацией страниц, поиском товаров, страницами каталога. Добавление товаров в избранное, корзину, заказы. Отдельная страница для каждого товара. Возможность поверхностной регистрации с хранилищем в localStorage, чтобы ходить по магазину как новый пользователь. Оценка продукта и многое другое. Заходите и попробуйте.', 
-        technologies: ['React', 'Zustand', 'React-yandex-maps'],
-        link: './projects/onlineStore/index.html', 
-        img: 'online-store'
-    },
-    {
-        title: 'Погода IOS', 
-        subtitle: 'Приложение-клон погоды iOS. С функционалом как в оригинальном приложении. Просмотр погоды в реальном времени. Графики и другие метеорологические показетели', 
-        technologies: ['Vue', 'Chart.js', 'Rest API', 'Pinia'],
-        link: './projects/wheather/index.html', 
-        img: 'weather'
-    },
-    {
-        title: 'AMIS-LEAK', 
-        subtitle: 'Коммерческое приложение AMIS-LEAK разработано компанией для частного использования. Получение данных с удаленного сервера для математических расчетов, использование данных для построения графиков и анализа. Создание собственных промежуточных точек на карте и полный доступ к их отключению/включению отслеживания. Интеграция с PostgreSQL для создания собственной базы данных, хранения необходимой информации и работы с ней.', 
-        technologies: ['Vue', 'Pinia', 'Chart.js', 'Axios', 'Vue-yandex-maps', 'Xlsx'],
-        link: '',
-        img: 'amis-leak'
-    },
-])
 </script>
 
 <style scoped>
@@ -505,11 +470,6 @@ main {
     gap: 6px;
 }
 
-.projects {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-}
 .contacts {
     display: flex;
     flex-direction: column;
