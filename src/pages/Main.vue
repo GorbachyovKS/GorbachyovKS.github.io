@@ -76,6 +76,7 @@
                                 <br>Остальное: Chart.js, Socket.io, GSAP, Pixi, Three.js, Axios, Pinia Colada, Storybook</li>
                             <li>Верстка: HTML, CSS с препроцессорами и без</li>
                             <li>Дополнительно: Figma, Git, GitLab, CI/CD, Node.js, Express, Sequelize</li>
+                            <li>AI: автоматизация, оптимизация, LLM, агенты и скиллы</li>
                         </ul>
                     </div>
                 </div>
@@ -102,6 +103,7 @@
                         <li>— Работа с документацией проекта</li>
                         <li>— Анализ рынка и конкурентов</li>
                         <li>— Интеграция с сервисами партнёров</li>
+                        <li>— Автоматизация и оптимизация, работа с LLM, настройка агентов и скиллов</li>
                     </ul>
                 </article>
                 <article class="job">
