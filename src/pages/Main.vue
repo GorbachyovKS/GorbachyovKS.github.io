@@ -85,7 +85,7 @@
                 <h1>Опыт работы</h1>
                 <article class="job">
                     <h3>Lead Frontend Developer</h3>
-                    <p class="job-meta">«Медиабаинг» · октябрь 2024 — настоящее время</p>
+                    <p class="job-meta">iGaming / AdTech Platform (NDA) · октябрь 2024 — настоящее время</p>
                     <ul>
                         <li>— Разработка клиентской части веб-приложений</li>
                         <li>— Code review</li>
